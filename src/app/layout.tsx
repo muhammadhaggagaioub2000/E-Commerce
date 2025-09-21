@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import { Toaster } from "@/components/ui/sonner"
+import Navbar from "./_components/Navbar/Page";
+import "../../node_modules/@fortawesome/fontawesome-free/css/all.min.css";
+import Providers from "../../Providers";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -27,7 +30,12 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Providers>
+        <Toaster/>
+        <Navbar />
         {children}
+        </Providers>
+
       </body>
     </html>
   );
