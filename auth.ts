@@ -58,7 +58,7 @@ export const authOpetion: AuthOptions =
         {
             if(token)
             {
-            session.user  = token.user
+            session.user   = token.user
             }
             return session
         }

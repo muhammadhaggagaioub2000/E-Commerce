@@ -3,12 +3,9 @@ import { signOut, useSession } from "next-auth/react"
 import Link from "next/link"
 import { useState } from "react"
 import { FaBars, FaTimes } from "react-icons/fa"
-
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const { data:session, status } = useSession()
-
-
   return (
     <nav className="bg-white text-black sticky top-0 z-20 shadow-md">
       <div className="container flex justify-between items-center w-[90%] mx-auto py-4">

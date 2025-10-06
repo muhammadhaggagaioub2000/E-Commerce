@@ -1,12 +1,9 @@
-"use client"
 import React from 'react'
-import Image from 'next/image'
-import error from "../../../public/error.svg"
+
 export default function NotFound() {
   return (
     <>
- <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-      <Image src={error} alt="404 Error Page" />
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <h2 className="text-3xl font-semibold mb-4">Page Not Found</h2>
       <a
         href="/"
@@ -14,6 +11,7 @@ export default function NotFound() {
       >
         Back to Home
       </a>
-    </div>    </>
-  )
+    </div>
+    </>
+    )
 }
