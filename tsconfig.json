@@ -25,3 +25,5 @@
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
 }
+git remote add origin https://github.com/muhammadhaggagaioub2000/E-Commerce.git 
+git push -u origin main
